@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Gameplay trailer for Research Factory, a factory building game coming soon to Steam, with a download of the playtest build.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap">
 <style>
-/* One dark world, as the game: night ground, cyan lines, the Core's orange. A single column of three films. */
+/* One dark world, as the game: night ground, cyan lines, the Core's orange. A single column of videos. */
 :root {
   --night: #0b0e18; --panel: #121829; --line: #23405a; --text: #e8eef7; --dim: #93a4bd; --cyan: #3ad1ff; --sun: #ff8a30;
   --display: "Inter", "Segoe UI", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
@@ -26,6 +26,8 @@ header p { margin: 0; color: var(--dim); max-width: 62ch; }
 .get { align-self: flex-start; margin-top: 10px; padding: 12px 20px; border: 1px solid var(--sun); border-radius: 10px; background: #2a1808; color: var(--text); font-weight: 600; text-decoration: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
 .get:hover { background: #3a210b; }
 .get:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.get.chat { border-color: var(--cyan); background: #08222a; }
+.get.chat:hover { background: #0b303b; }
 .get span { font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--dim); letter-spacing: .06em; }
 section { display: flex; flex-direction: column; gap: 12px; }
 .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
@@ -45,6 +47,7 @@ footer { font-family: var(--mono); font-size: 12px; color: var(--dim); border-to
     <p>Fly a ship over a sector, mine with Quantum Miners, belt components into the Core and let drones build from it. Both trailers below were recorded in the game.</p>
     <div class="soon">COMING SOON ON STEAM</div>
     <a class="get" href="https://drive.google.com/file/d/1eroZNmPtzTE7RwYgbJ6srW6YoiO_PCzY/view" target="_blank" rel="noopener">Download the playtest build <span>Windows · version 0.1.0 · zip on Google Drive</span></a>
+    <a class="get chat" href="https://discord.gg/tUB6HGY2a" target="_blank" rel="noopener">Join the Discord <span>news, feedback and playtest talk</span></a>
   </header>
 
   <section>
@@ -56,7 +59,7 @@ footer { font-family: var(--mono); font-size: 12px; color: var(--dim); border-to
   <section>
     <div class="head"><h2>Systems tour</h2><span class="meta">1:51 · music: SKYFORGE</span></div>
     <video controls preload="metadata" playsinline poster="long.jpg" src="long.mp4"></video>
-    <p>Every system in one film, recorded on the newest build: a Quantum Miner set up on an ore spot and its first line built by drones, research and panels, Turbines on water, the three art styles, Matter Beams running into the Core, and the whole sector at the end.</p>
+    <p>Every system in one video, recorded on the newest build: a Quantum Miner set up on an ore spot and its first line built by drones, research and panels, Turbines on water, the three art styles, Matter Beams running into the Core, and the whole sector at the end.</p>
   </section>
 
   <footer>Gameplay footage in 1080p at 60 frames a second, original music.</footer>
