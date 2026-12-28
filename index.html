@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Factory trailer</title>
+<meta name="claude:search" content="Gameplay trailer for Research Factory, a factory building game coming soon to Steam, with a download of the playtest build.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* One dark world, as the game: night ground, cyan lines, the Core's orange. A single column of three films. */
+:root {
+  --night: #0b0e18; --panel: #121829; --line: #23405a; --text: #e8eef7; --dim: #93a4bd; --cyan: #3ad1ff; --sun: #ff8a30;
+  --display: "Inter", "Segoe UI", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--night); }
+body { margin: 0; background: var(--night); color: var(--text); font-family: var(--display); line-height: 1.5; }
+main { max-width: 960px; margin: 0 auto; padding: 40px 16px 56px; display: flex; flex-direction: column; gap: 36px; }
+header { display: flex; flex-direction: column; gap: 8px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .28em; color: var(--cyan); text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(30px, 6vw, 46px); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; text-wrap: balance; }
+h1 span { color: var(--cyan); font-weight: 400; letter-spacing: .3em; }
+header p { margin: 0; color: var(--dim); max-width: 62ch; }
+.soon { font-family: var(--mono); font-size: 13px; letter-spacing: .2em; color: var(--sun); }
+.get { align-self: flex-start; margin-top: 10px; padding: 12px 20px; border: 1px solid var(--sun); border-radius: 10px; background: #2a1808; color: var(--text); font-weight: 600; text-decoration: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.get:hover { background: #3a210b; }
+.get:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.get span { font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--dim); letter-spacing: .06em; }
+section { display: flex; flex-direction: column; gap: 12px; }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+h2 { margin: 0; font-size: 22px; font-weight: 600; }
+.meta { font-family: var(--mono); font-size: 12px; color: var(--dim); letter-spacing: .06em; }
+section p { margin: 0; color: var(--dim); max-width: 65ch; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: 10px; }
+video:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+footer { font-family: var(--mono); font-size: 12px; color: var(--dim); border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Gameplay trailer</div>
+    <h1><span>Research</span> Factory</h1>
+    <p>Fly a ship over a sector, mine with Quantum Miners, belt components into the Core and let drones build from it. The trailer below was recorded in the game.</p>
+    <div class="soon">COMING SOON ON STEAM</div>
+    <a class="get" href="https://drive.google.com/file/d/1eroZNmPtzTE7RwYgbJ6srW6YoiO_PCzY/view" target="_blank" rel="noopener">Download the playtest build <span>Windows · version 0.1.0 · zip on Google Drive</span></a>
+  </header>
+
+  <section>
+    <div class="head"><h2>The trailer</h2><span class="meta">1:51 · music: SKYFORGE</span></div>
+    <video controls preload="metadata" playsinline poster="long.jpg" src="long.mp4"></video>
+    <p>Everything in one film, recorded on the newest build: a Quantum Miner set up on an ore spot and its first line built by drones, research and panels, Turbines on water, the three art styles, Matter Beams running into the Core, and the whole sector at the end.</p>
+  </section>
+
+  <footer>Gameplay footage in 1080p at 60 frames a second, original music.</footer>
+</main>
+</body>
+</html>
