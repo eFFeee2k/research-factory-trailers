@@ -40,6 +40,17 @@ td.ver, td.date { font-family: var(--mono); font-size: 13px; }
 td a { color: var(--sun); font-weight: 600; }
 td a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 .note { display: inline-block; padding: 2px 9px; border: 1px solid var(--cyan); border-radius: 6px; font-family: var(--mono); font-size: 12px; color: var(--cyan); }
+td.what { white-space: normal; min-width: 240px; }
+td.ver, td.date, td.dl { vertical-align: top; }
+summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+summary::-webkit-details-marker { display: none; }
+summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.more { font-family: var(--mono); font-size: 12px; color: var(--dim); text-decoration: underline; text-underline-offset: 3px; }
+.more::after { content: " +"; }
+details[open] .more::after { content: " -"; }
+summary:hover .more { color: var(--text); }
+details ul { margin: 10px 0 2px; padding-left: 18px; color: var(--dim); font-size: 14px; max-width: 52ch; }
+details li + li { margin-top: 4px; }
 tr.old td { color: var(--dim); }
 tr.old td.ver, tr.old td.date, tr.old td a { text-decoration: line-through; }
 tr.old td a { color: var(--dim); font-weight: 400; }
@@ -69,8 +80,9 @@ footer { font-family: var(--mono); font-size: 12px; color: var(--dim); border-to
           <thead><tr><th>Version</th><th>Added</th><th>What is new</th><th>Download</th></tr></thead>
           <tbody>
             <!-- A new build goes on top; the row under it gets class="old" and its link becomes crossed-out text. -->
-            <tr><td class="ver">0.1.1</td><td class="date">29 Dec 2026</td><td><span class="note">Tutorial added</span></td><td><a href="https://github.com/eFFeee2k/research-factory-trailers/releases/download/v0.1.1/Research-Factory-0.1.1-20261229.zip">Download zip</a></td></tr>
-            <tr class="old"><td class="ver">0.1.0</td><td class="date">28 Dec 2026</td><td><span class="note">First playtest build</span></td><td><s>Replaced by 0.1.1</s></td></tr>
+            <tr><td class="ver">0.1.2</td><td class="date">30 Dec 2026</td><td class="what"><details><summary><span class="note">Research revamp</span><span class="more">change notes</span></summary><ul><li>Research rebuilt: nine milestones, each with optional upgrades. Older saves carry over.</li><li>The robot sprints with [Shift] and rides powered Drone Poles.</li><li>Robot drones: four drones that travel with you and build around you.</li><li>Sector map: pan around, send the robot, work on whole selections.</li><li>A free camera as an option.</li><li>A pop-up asks before anything that can't be undone.</li><li>Fixes from the first testers: Skip hands you the Core, right-click puts away what you hold.</li></ul></details></td><td class="dl"><a href="https://github.com/eFFeee2k/research-factory-trailers/releases/download/v0.1.2/Research-Factory-0.1.2-20261229.zip">Download zip</a></td></tr>
+            <tr class="old"><td class="ver">0.1.1</td><td class="date">29 Dec 2026</td><td class="what"><details><summary><span class="note">Tutorial added</span><span class="more">change notes</span></summary><ul><li>A full tutorial, optional: it builds your first production line step by step, with tip cards later on.</li><li>Research costs evened out from tier to tier.</li><li>Copy and paste: the copy is in hand at once, [R] turns it, [F] mirrors it.</li><li>Calmer warning marks on machines.</li></ul></details></td><td class="dl"><s>Replaced by 0.1.2</s></td></tr>
+            <tr class="old"><td class="ver">0.1.0</td><td class="date">28 Dec 2026</td><td class="what"><details><summary><span class="note">First playtest build</span><span class="more">change notes</span></summary><ul><li>The first build for testers.</li><li>Quit button and a "Pack feedback" zip in the options.</li></ul></details></td><td class="dl"><s>Replaced by 0.1.1</s></td></tr>
           </tbody>
         </table>
       </div>
